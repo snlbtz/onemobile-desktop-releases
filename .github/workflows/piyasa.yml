@@ -1,0 +1,39 @@
+# Weekly refresh of piyasa/fiyatlar.json (ONE MOBİLE second-hand prices).
+# Mondays 07:00 Europe/Istanbul (04:00 UTC); can also be run by hand from
+# the Actions tab ("Run workflow").
+name: Piyasa fiyatları
+
+on:
+  schedule:
+    - cron: "0 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: piyasa
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh prices
+        id: run
+        run: |
+          python3 -I piyasa/guncelle.py | tee out.txt
+          echo "msg=$(grep '^COMMIT_MSG=' out.txt | cut -d= -f2-)" >> "$GITHUB_OUTPUT"
+      - name: Commit
+        run: |
+          git config user.name "piyasa-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add piyasa/fiyatlar.json piyasa/kaynak.json piyasa/rapor.md
+          if git diff --cached --quiet; then echo "Değişiklik yok"; exit 0; fi
+          git commit -m "${{ steps.run.outputs.msg }}"
+          git push
