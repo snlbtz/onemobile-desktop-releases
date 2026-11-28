@@ -1,0 +1,3305 @@
+{
+ "schema": 1,
+ "updatedAt": "2026-11-28",
+ "usdTry": 50.77,
+ "source": "Cimri yenilenmiş ve sıfır telefon fiyatları (en ucuz teklifler), Apple Türkiye liste fiyatları; dükkân satış fiyatına göre yuvarlandı.",
+ "models": [
+  {
+   "id": "iphone-11",
+   "brand": "Apple",
+   "series": "iPhone 11",
+   "name": "iPhone 11",
+   "prices": {
+    "64": 13000,
+    "128": 16000,
+    "256": 18500
+   },
+   "new": null,
+   "colors": [
+    [
+     "Siyah",
+     0
+    ],
+    [
+     "Beyaz",
+     0
+    ],
+    [
+     "Mor",
+     -2
+    ],
+    [
+     "Yeşil",
+     0
+    ],
+    [
+     "Sarı",
+     -3
+    ],
+    [
+     "Kırmızı",
+     -3
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-11-pro",
+   "brand": "Apple",
+   "series": "iPhone 11",
+   "name": "iPhone 11 Pro",
+   "prices": {
+    "64": 16000,
+    "256": 19000,
+    "512": 21000
+   },
+   "new": null,
+   "colors": [
+    [
+     "Uzay Grisi",
+     0
+    ],
+    [
+     "Gümüş",
+     0
+    ],
+    [
+     "Altın",
+     0
+    ],
+    [
+     "Gece Yeşili",
+     2
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-11-pro-max",
+   "brand": "Apple",
+   "series": "iPhone 11",
+   "name": "iPhone 11 Pro Max",
+   "prices": {
+    "64": 19000,
+    "256": 22000,
+    "512": 24000
+   },
+   "new": null,
+   "colors": [
+    [
+     "Uzay Grisi",
+     0
+    ],
+    [
+     "Gümüş",
+     0
+    ],
+    [
+     "Altın",
+     0
+    ],
+    [
+     "Gece Yeşili",
+     2
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-12-mini",
+   "brand": "Apple",
+   "series": "iPhone 12",
+   "name": "iPhone 12 mini",
+   "prices": {
+    "64": 13500,
+    "128": 15500,
+    "256": 17500
+   },
+   "new": null,
+   "colors": [
+    [
+     "Siyah",
+     0
+    ],
+    [
+     "Beyaz",
+     0
+    ],
+    [
+     "Mavi",
+     0
+    ],
+    [
+     "Yeşil",
+     0
+    ],
+    [
+     "Mor",
+     -2
+    ],
+    [
+     "Kırmızı",
+     -3
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-12",
+   "brand": "Apple",
+   "series": "iPhone 12",
+   "name": "iPhone 12",
+   "prices": {
+    "64": 17000,
+    "128": 20000,
+    "256": 23000
+   },
+   "new": null,
+   "colors": [
+    [
+     "Siyah",
+     0
+    ],
+    [
+     "Beyaz",
+     0
+    ],
+    [
+     "Mavi",
+     0
+    ],
+    [
+     "Yeşil",
+     0
+    ],
+    [
+     "Mor",
+     -2
+    ],
+    [
+     "Kırmızı",
+     -3
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-12-pro",
+   "brand": "Apple",
+   "series": "iPhone 12",
+   "name": "iPhone 12 Pro",
+   "prices": {
+    "128": 24000,
+    "256": 27000,
+    "512": 29000
+   },
+   "new": null,
+   "colors": [
+    [
+     "Grafit",
+     0
+    ],
+    [
+     "Gümüş",
+     0
+    ],
+    [
+     "Altın",
+     0
+    ],
+    [
+     "Pasifik Mavisi",
+     2
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-12-pro-max",
+   "brand": "Apple",
+   "series": "iPhone 12",
+   "name": "iPhone 12 Pro Max",
+   "prices": {
+    "128": 28000,
+    "256": 31000,
+    "512": 33000
+   },
+   "new": null,
+   "colors": [
+    [
+     "Grafit",
+     0
+    ],
+    [
+     "Gümüş",
+     0
+    ],
+    [
+     "Altın",
+     0
+    ],
+    [
+     "Pasifik Mavisi",
+     2
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-13-mini",
+   "brand": "Apple",
+   "series": "iPhone 13",
+   "name": "iPhone 13 mini",
+   "prices": {
+    "128": 21000,
+    "256": 24000,
+    "512": 26000
+   },
+   "new": null,
+   "colors": [
+    [
+     "Gece Yarısı",
+     0
+    ],
+    [
+     "Yıldız Işığı",
+     0
+    ],
+    [
+     "Mavi",
+     0
+    ],
+    [
+     "Pembe",
+     0
+    ],
+    [
+     "Yeşil",
+     0
+    ],
+    [
+     "Kırmızı",
+     -3
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-13",
+   "brand": "Apple",
+   "series": "iPhone 13",
+   "name": "iPhone 13",
+   "prices": {
+    "128": 26000,
+    "256": 29500,
+    "512": 32000
+   },
+   "new": null,
+   "colors": [
+    [
+     "Gece Yarısı",
+     0
+    ],
+    [
+     "Yıldız Işığı",
+     0
+    ],
+    [
+     "Mavi",
+     0
+    ],
+    [
+     "Pembe",
+     0
+    ],
+    [
+     "Yeşil",
+     0
+    ],
+    [
+     "Kırmızı",
+     -3
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-13-pro",
+   "brand": "Apple",
+   "series": "iPhone 13",
+   "name": "iPhone 13 Pro",
+   "prices": {
+    "128": 35000,
+    "256": 38500,
+    "512": 41000,
+    "1024": 43000
+   },
+   "new": null,
+   "colors": [
+    [
+     "Grafit",
+     0
+    ],
+    [
+     "Gümüş",
+     0
+    ],
+    [
+     "Altın",
+     0
+    ],
+    [
+     "Sierra Mavisi",
+     2
+    ],
+    [
+     "Köknar Yeşili",
+     0
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-13-pro-max",
+   "brand": "Apple",
+   "series": "iPhone 13",
+   "name": "iPhone 13 Pro Max",
+   "prices": {
+    "128": 40000,
+    "256": 44000,
+    "512": 47000,
+    "1024": 49000
+   },
+   "new": null,
+   "colors": [
+    [
+     "Grafit",
+     0
+    ],
+    [
+     "Gümüş",
+     0
+    ],
+    [
+     "Altın",
+     0
+    ],
+    [
+     "Sierra Mavisi",
+     2
+    ],
+    [
+     "Köknar Yeşili",
+     0
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-14",
+   "brand": "Apple",
+   "series": "iPhone 14",
+   "name": "iPhone 14",
+   "prices": {
+    "128": 31500,
+    "256": 38000,
+    "512": 41000
+   },
+   "new": null,
+   "colors": [
+    [
+     "Gece Yarısı",
+     0
+    ],
+    [
+     "Yıldız Işığı",
+     0
+    ],
+    [
+     "Mavi",
+     0
+    ],
+    [
+     "Mor",
+     0
+    ],
+    [
+     "Sarı",
+     -3
+    ],
+    [
+     "Kırmızı",
+     -3
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-14-plus",
+   "brand": "Apple",
+   "series": "iPhone 14",
+   "name": "iPhone 14 Plus",
+   "prices": {
+    "128": 37000,
+    "256": 41000,
+    "512": 44000
+   },
+   "new": null,
+   "colors": [
+    [
+     "Gece Yarısı",
+     0
+    ],
+    [
+     "Yıldız Işığı",
+     0
+    ],
+    [
+     "Mavi",
+     0
+    ],
+    [
+     "Mor",
+     0
+    ],
+    [
+     "Sarı",
+     -3
+    ],
+    [
+     "Kırmızı",
+     -3
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-14-pro",
+   "brand": "Apple",
+   "series": "iPhone 14",
+   "name": "iPhone 14 Pro",
+   "prices": {
+    "128": 45000,
+    "256": 49000,
+    "512": 52000,
+    "1024": 55000
+   },
+   "new": null,
+   "colors": [
+    [
+     "Uzay Siyahı",
+     0
+    ],
+    [
+     "Gümüş",
+     0
+    ],
+    [
+     "Altın",
+     0
+    ],
+    [
+     "Derin Mor",
+     3
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-14-pro-max",
+   "brand": "Apple",
+   "series": "iPhone 14",
+   "name": "iPhone 14 Pro Max",
+   "prices": {
+    "128": 51000,
+    "256": 56000,
+    "512": 60000,
+    "1024": 63000
+   },
+   "new": null,
+   "colors": [
+    [
+     "Uzay Siyahı",
+     0
+    ],
+    [
+     "Gümüş",
+     0
+    ],
+    [
+     "Altın",
+     0
+    ],
+    [
+     "Derin Mor",
+     3
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-15",
+   "brand": "Apple",
+   "series": "iPhone 15",
+   "name": "iPhone 15",
+   "prices": {
+    "128": 43000,
+    "256": 47000,
+    "512": 51000
+   },
+   "new": null,
+   "colors": [
+    [
+     "Siyah",
+     0
+    ],
+    [
+     "Mavi",
+     0
+    ],
+    [
+     "Yeşil",
+     0
+    ],
+    [
+     "Sarı",
+     -2
+    ],
+    [
+     "Pembe",
+     -2
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-15-plus",
+   "brand": "Apple",
+   "series": "iPhone 15",
+   "name": "iPhone 15 Plus",
+   "prices": {
+    "128": 47000,
+    "256": 51000,
+    "512": 55000
+   },
+   "new": null,
+   "colors": [
+    [
+     "Siyah",
+     0
+    ],
+    [
+     "Mavi",
+     0
+    ],
+    [
+     "Yeşil",
+     0
+    ],
+    [
+     "Sarı",
+     -2
+    ],
+    [
+     "Pembe",
+     -2
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-15-pro",
+   "brand": "Apple",
+   "series": "iPhone 15",
+   "name": "iPhone 15 Pro",
+   "prices": {
+    "128": 61000,
+    "256": 66000,
+    "512": 71000,
+    "1024": 75000
+   },
+   "new": null,
+   "colors": [
+    [
+     "Siyah Titanyum",
+     0
+    ],
+    [
+     "Beyaz Titanyum",
+     0
+    ],
+    [
+     "Mavi Titanyum",
+     0
+    ],
+    [
+     "Natürel Titanyum",
+     2
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-15-pro-max",
+   "brand": "Apple",
+   "series": "iPhone 15",
+   "name": "iPhone 15 Pro Max",
+   "prices": {
+    "256": 67000,
+    "512": 73000,
+    "1024": 78000
+   },
+   "new": null,
+   "colors": [
+    [
+     "Siyah Titanyum",
+     0
+    ],
+    [
+     "Beyaz Titanyum",
+     0
+    ],
+    [
+     "Mavi Titanyum",
+     0
+    ],
+    [
+     "Natürel Titanyum",
+     2
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-16e",
+   "brand": "Apple",
+   "series": "iPhone 16",
+   "name": "iPhone 16e",
+   "prices": {
+    "128": 35000,
+    "256": 39500,
+    "512": 44500
+   },
+   "new": null,
+   "colors": [
+    [
+     "Siyah",
+     0
+    ],
+    [
+     "Beyaz",
+     0
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-16",
+   "brand": "Apple",
+   "series": "iPhone 16",
+   "name": "iPhone 16",
+   "prices": {
+    "128": 57000,
+    "256": 62000,
+    "512": 68000
+   },
+   "new": null,
+   "colors": [
+    [
+     "Siyah",
+     0
+    ],
+    [
+     "Beyaz",
+     0
+    ],
+    [
+     "Pembe",
+     -2
+    ],
+    [
+     "Deniz Mavisi",
+     0
+    ],
+    [
+     "Lacivert",
+     0
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-16-plus",
+   "brand": "Apple",
+   "series": "iPhone 16",
+   "name": "iPhone 16 Plus",
+   "prices": {
+    "128": 61000,
+    "256": 66000,
+    "512": 72000
+   },
+   "new": null,
+   "colors": [
+    [
+     "Siyah",
+     0
+    ],
+    [
+     "Beyaz",
+     0
+    ],
+    [
+     "Pembe",
+     -2
+    ],
+    [
+     "Deniz Mavisi",
+     0
+    ],
+    [
+     "Lacivert",
+     0
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-16-pro",
+   "brand": "Apple",
+   "series": "iPhone 16",
+   "name": "iPhone 16 Pro",
+   "prices": {
+    "128": 73000,
+    "256": 79000,
+    "512": 85000,
+    "1024": 91000
+   },
+   "new": null,
+   "colors": [
+    [
+     "Siyah Titanyum",
+     0
+    ],
+    [
+     "Beyaz Titanyum",
+     0
+    ],
+    [
+     "Natürel Titanyum",
+     0
+    ],
+    [
+     "Çöl Titanyum",
+     3
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-16-pro-max",
+   "brand": "Apple",
+   "series": "iPhone 16",
+   "name": "iPhone 16 Pro Max",
+   "prices": {
+    "256": 86000,
+    "512": 93000,
+    "1024": 100000
+   },
+   "new": null,
+   "colors": [
+    [
+     "Siyah Titanyum",
+     0
+    ],
+    [
+     "Beyaz Titanyum",
+     0
+    ],
+    [
+     "Natürel Titanyum",
+     0
+    ],
+    [
+     "Çöl Titanyum",
+     3
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-17e",
+   "brand": "Apple",
+   "series": "iPhone 17",
+   "name": "iPhone 17e",
+   "prices": {
+    "256": 46000,
+    "512": 56000
+   },
+   "new": {
+    "256": 72999,
+    "512": 89999
+   },
+   "colors": [
+    [
+     "Siyah",
+     0
+    ],
+    [
+     "Beyaz",
+     0
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-17",
+   "brand": "Apple",
+   "series": "iPhone 17",
+   "name": "iPhone 17",
+   "prices": {
+    "256": 66000,
+    "512": 76000
+   },
+   "new": {
+    "256": 99999,
+    "512": 116999
+   },
+   "colors": [
+    [
+     "Siyah",
+     0
+    ],
+    [
+     "Beyaz",
+     0
+    ],
+    [
+     "Lavanta",
+     0
+    ],
+    [
+     "Ada Çayı",
+     0
+    ],
+    [
+     "Sis Mavisi",
+     0
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-air",
+   "brand": "Apple",
+   "series": "iPhone 17",
+   "name": "iPhone Air",
+   "prices": {
+    "256": 74000,
+    "512": 84000,
+    "1024": 94000
+   },
+   "new": {
+    "256": 122999,
+    "512": 139999,
+    "1024": 173999
+   },
+   "colors": [
+    [
+     "Uzay Siyahı",
+     0
+    ],
+    [
+     "Bulut Beyazı",
+     0
+    ],
+    [
+     "Açık Altın",
+     0
+    ],
+    [
+     "Gök Mavisi",
+     0
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-17-pro",
+   "brand": "Apple",
+   "series": "iPhone 17",
+   "name": "iPhone 17 Pro",
+   "prices": {
+    "256": 89000,
+    "512": 100000,
+    "1024": 112000
+   },
+   "new": null,
+   "colors": [
+    [
+     "Kozmik Turuncu",
+     3
+    ],
+    [
+     "Abis",
+     0
+    ],
+    [
+     "Gümüş",
+     -2
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-17-pro-max",
+   "brand": "Apple",
+   "series": "iPhone 17",
+   "name": "iPhone 17 Pro Max",
+   "prices": {
+    "256": 97000,
+    "512": 108000,
+    "1024": 120000
+   },
+   "new": null,
+   "colors": [
+    [
+     "Kozmik Turuncu",
+     3
+    ],
+    [
+     "Abis",
+     0
+    ],
+    [
+     "Gümüş",
+     -2
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-18-pro",
+   "brand": "Apple",
+   "series": "iPhone 18",
+   "name": "iPhone 18 Pro",
+   "prices": {
+    "256": 115000,
+    "512": 128000,
+    "1024": 155000
+   },
+   "new": {
+    "256": 137999,
+    "512": 154999,
+    "1024": 188999
+   },
+   "colors": [
+    [
+     "Burgonya",
+     2
+    ],
+    [
+     "Buzul",
+     0
+    ],
+    [
+     "Gümüş",
+     0
+    ],
+    [
+     "Siyah",
+     0
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-18-pro-max",
+   "brand": "Apple",
+   "series": "iPhone 18",
+   "name": "iPhone 18 Pro Max",
+   "prices": {
+    "256": 126000,
+    "512": 140000,
+    "1024": 167000
+   },
+   "new": {
+    "256": 149999,
+    "512": 166999,
+    "1024": 200999
+   },
+   "colors": [
+    [
+     "Burgonya",
+     2
+    ],
+    [
+     "Buzul",
+     0
+    ],
+    [
+     "Gümüş",
+     0
+    ],
+    [
+     "Siyah",
+     0
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "iphone-duo",
+   "brand": "Apple",
+   "series": "iPhone 18",
+   "name": "iPhone Duo",
+   "prices": {
+    "256": 184000,
+    "512": 197500,
+    "1024": 225000
+   },
+   "new": {
+    "256": 229999,
+    "512": 246999,
+    "1024": 280999
+   },
+   "colors": [
+    [
+     "Gece Rengi",
+     0
+    ],
+    [
+     "Yıldız Rengi",
+     0
+    ]
+   ],
+   "newKind": "apple"
+  },
+  {
+   "id": "samsung-galaxy-s20-fe",
+   "brand": "Samsung",
+   "series": "Galaxy S",
+   "name": "Galaxy S20 FE",
+   "prices": {
+    "128": 11000
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-s21",
+   "brand": "Samsung",
+   "series": "Galaxy S",
+   "name": "Galaxy S21",
+   "prices": {
+    "128": 16000
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-s21-fe",
+   "brand": "Samsung",
+   "series": "Galaxy S",
+   "name": "Galaxy S21 FE",
+   "prices": {
+    "128": 14500
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-s21-ultra",
+   "brand": "Samsung",
+   "series": "Galaxy S",
+   "name": "Galaxy S21 Ultra",
+   "prices": {
+    "128": 24250
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-s22-ultra",
+   "brand": "Samsung",
+   "series": "Galaxy S",
+   "name": "Galaxy S22 Ultra",
+   "prices": {
+    "128": 37500,
+    "256": 39250,
+    "512": 40500
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-s23",
+   "brand": "Samsung",
+   "series": "Galaxy S",
+   "name": "Galaxy S23",
+   "prices": {
+    "128": 25500,
+    "256": 26750
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-s23-fe",
+   "brand": "Samsung",
+   "series": "Galaxy S",
+   "name": "Galaxy S23 FE",
+   "prices": {
+    "128": 22250,
+    "256": 23000
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-s23-ultra",
+   "brand": "Samsung",
+   "series": "Galaxy S",
+   "name": "Galaxy S23 Ultra",
+   "prices": {
+    "256": 41250,
+    "512": 43750
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-s24",
+   "brand": "Samsung",
+   "series": "Galaxy S",
+   "name": "Galaxy S24",
+   "prices": {
+    "128": 34500,
+    "256": 35500
+   },
+   "new": {
+    "256": 43153
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-s24-fe",
+   "brand": "Samsung",
+   "series": "Galaxy S",
+   "name": "Galaxy S24 FE",
+   "prices": {
+    "256": 29250
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-s24-plus",
+   "brand": "Samsung",
+   "series": "Galaxy S",
+   "name": "Galaxy S24+",
+   "prices": {
+    "256": 39000
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-s24-ultra",
+   "brand": "Samsung",
+   "series": "Galaxy S",
+   "name": "Galaxy S24 Ultra",
+   "prices": {
+    "256": 50500,
+    "512": 58250
+   },
+   "new": {
+    "256": 67230
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-s25",
+   "brand": "Samsung",
+   "series": "Galaxy S",
+   "name": "Galaxy S25",
+   "prices": {
+    "256": 38500
+   },
+   "new": {
+    "256": 49305
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-s25-plus",
+   "brand": "Samsung",
+   "series": "Galaxy S",
+   "name": "Galaxy S25+",
+   "prices": {
+    "256": 48250
+   },
+   "new": {
+    "256": 61994
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-s25-fe",
+   "brand": "Samsung",
+   "series": "Galaxy S",
+   "name": "Galaxy S25 FE",
+   "prices": {
+    "256": 30250
+   },
+   "new": {
+    "256": 37871
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-s25-ultra",
+   "brand": "Samsung",
+   "series": "Galaxy S",
+   "name": "Galaxy S25 Ultra",
+   "prices": {
+    "256": 59000,
+    "512": 65000
+   },
+   "new": {
+    "256": 71176,
+    "512": 73919,
+    "1024": 86399
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-s26",
+   "brand": "Samsung",
+   "series": "Galaxy S",
+   "name": "Galaxy S26",
+   "prices": {
+    "256": 47750
+   },
+   "new": {
+    "256": 58280
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-s26-plus",
+   "brand": "Samsung",
+   "series": "Galaxy S",
+   "name": "Galaxy S26+",
+   "prices": {
+    "256": 55750
+   },
+   "new": {
+    "256": 68059
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-s26-fe",
+   "brand": "Samsung",
+   "series": "Galaxy S",
+   "name": "Galaxy S26 FE",
+   "prices": {
+    "128": 29750,
+    "256": 34250
+   },
+   "new": {
+    "128": 36189,
+    "256": 41799
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-s26-ultra",
+   "brand": "Samsung",
+   "series": "Galaxy S",
+   "name": "Galaxy S26 Ultra",
+   "prices": {
+    "256": 69000,
+    "512": 76000,
+    "1024": 93750
+   },
+   "new": {
+    "256": 84025,
+    "512": 92799,
+    "1024": 114361
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-note-20",
+   "brand": "Samsung",
+   "series": "Galaxy Note",
+   "name": "Galaxy Note 20",
+   "prices": {
+    "256": 21750
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-note-20-ultra",
+   "brand": "Samsung",
+   "series": "Galaxy Note",
+   "name": "Galaxy Note 20 Ultra",
+   "prices": {
+    "256": 27250
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a04",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A04",
+   "prices": {
+    "64": 7000,
+    "128": 7250
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a05",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A05",
+   "prices": {
+    "128": 10000
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a06",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A06",
+   "prices": {
+    "128": 9000
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a07-5g",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A07 5G",
+   "prices": {
+    "128": 9000
+   },
+   "new": {
+    "128": 11308
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a08",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A08",
+   "prices": {
+    "128": 9000
+   },
+   "new": {
+    "128": 11377
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a13",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A13",
+   "prices": {
+    "128": 8500
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a15",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A15",
+   "prices": {
+    "128": 11000
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a16",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A16",
+   "prices": {
+    "128": 10750
+   },
+   "new": {
+    "128": 13616
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a17-5g",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A17 5G",
+   "prices": {
+    "128": 12750,
+    "256": 16000
+   },
+   "new": {
+    "128": 15990,
+    "256": 19949
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a18",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A18",
+   "prices": {
+    "128": 12250
+   },
+   "new": {
+    "128": 15439
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a23",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A23",
+   "prices": {
+    "128": 10000
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a25",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A25",
+   "prices": {
+    "128": 14000
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a26",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A26",
+   "prices": {
+    "128": 13500,
+    "256": 15250
+   },
+   "new": {
+    "128": 17975,
+    "256": 20141
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a27",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A27",
+   "prices": {
+    "256": 16000
+   },
+   "new": {
+    "256": 20059
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a33-5g",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A33 5G",
+   "prices": {
+    "128": 11000
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a34",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A34",
+   "prices": {
+    "128": 12000
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a35",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A35",
+   "prices": {
+    "128": 16000
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a36",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A36",
+   "prices": {
+    "256": 20250
+   },
+   "new": {
+    "256": 26879
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a37-5g",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A37 5G",
+   "prices": {
+    "128": 16750,
+    "256": 19750
+   },
+   "new": {
+    "128": 20919,
+    "256": 24759
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a53",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A53",
+   "prices": {
+    "128": 12500
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a54",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A54",
+   "prices": {
+    "128": 13250
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a55",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A55",
+   "prices": {
+    "128": 18500,
+    "256": 20750
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a56",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A56",
+   "prices": {
+    "128": 20250
+   },
+   "new": {
+    "128": 26870
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a57-5g",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A57 5G",
+   "prices": {
+    "128": 21750,
+    "256": 24750
+   },
+   "new": {
+    "128": 27071,
+    "256": 30959
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a71",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A71",
+   "prices": {
+    "128": 11000
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-a73",
+   "brand": "Samsung",
+   "series": "Galaxy A",
+   "name": "Galaxy A73",
+   "prices": {
+    "128": 15000,
+    "256": 16000
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-z-flip6",
+   "brand": "Samsung",
+   "series": "Galaxy Z",
+   "name": "Galaxy Z Flip6",
+   "prices": {
+    "256": 40750,
+    "512": 46750
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-z-flip7",
+   "brand": "Samsung",
+   "series": "Galaxy Z",
+   "name": "Galaxy Z Flip7",
+   "prices": {
+    "512": 62750
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-z-flip7-fe",
+   "brand": "Samsung",
+   "series": "Galaxy Z",
+   "name": "Galaxy Z Flip7 FE",
+   "prices": {
+    "128": 35750,
+    "256": 40000
+   },
+   "new": {
+    "128": 44639,
+    "256": 50134
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-z-flip8",
+   "brand": "Samsung",
+   "series": "Galaxy Z",
+   "name": "Galaxy Z Flip8",
+   "prices": {
+    "256": 59000
+   },
+   "new": {
+    "256": 71815
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-z-fold4",
+   "brand": "Samsung",
+   "series": "Galaxy Z",
+   "name": "Galaxy Z Fold4",
+   "prices": {
+    "256": 44750
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-z-fold5",
+   "brand": "Samsung",
+   "series": "Galaxy Z",
+   "name": "Galaxy Z Fold5",
+   "prices": {
+    "256": 56250,
+    "512": 57250,
+    "1024": 59250
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-z-fold6",
+   "brand": "Samsung",
+   "series": "Galaxy Z",
+   "name": "Galaxy Z Fold6",
+   "prices": {
+    "256": 67750,
+    "512": 68750,
+    "1024": 76000
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-z-fold7",
+   "brand": "Samsung",
+   "series": "Galaxy Z",
+   "name": "Galaxy Z Fold7",
+   "prices": {
+    "256": 71500,
+    "512": 76250,
+    "1024": 83000
+   },
+   "new": {
+    "256": 83999,
+    "512": 89663
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "samsung-galaxy-z-fold8",
+   "brand": "Samsung",
+   "series": "Galaxy Z",
+   "name": "Galaxy Z Fold8",
+   "prices": {
+    "256": 82250,
+    "512": 86500
+   },
+   "new": {
+    "256": 100443,
+    "512": 105527
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-redmi-note-10-pro",
+   "brand": "Xiaomi",
+   "series": "Redmi Note",
+   "name": "Redmi Note 10 Pro",
+   "prices": {
+    "128": 11000
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-redmi-note-11-pro-plus",
+   "brand": "Xiaomi",
+   "series": "Redmi Note",
+   "name": "Redmi Note 11 Pro+",
+   "prices": {
+    "128": 13250
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-redmi-note-12",
+   "brand": "Xiaomi",
+   "series": "Redmi Note",
+   "name": "Redmi Note 12",
+   "prices": {
+    "128": 10500
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-redmi-note-12-pro",
+   "brand": "Xiaomi",
+   "series": "Redmi Note",
+   "name": "Redmi Note 12 Pro",
+   "prices": {
+    "256": 11750
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-redmi-note-13",
+   "brand": "Xiaomi",
+   "series": "Redmi Note",
+   "name": "Redmi Note 13",
+   "prices": {
+    "256": 12500
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-redmi-note-13-pro",
+   "brand": "Xiaomi",
+   "series": "Redmi Note",
+   "name": "Redmi Note 13 Pro",
+   "prices": {
+    "256": 16000
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-redmi-note-14",
+   "brand": "Xiaomi",
+   "series": "Redmi Note",
+   "name": "Redmi Note 14",
+   "prices": {
+    "256": 14000
+   },
+   "new": {
+    "256": 17924
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-redmi-note-14-pro",
+   "brand": "Xiaomi",
+   "series": "Redmi Note",
+   "name": "Redmi Note 14 Pro",
+   "prices": {
+    "512": 19750
+   },
+   "new": {
+    "512": 25741
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-redmi-note-14-pro-plus",
+   "brand": "Xiaomi",
+   "series": "Redmi Note",
+   "name": "Redmi Note 14 Pro+",
+   "prices": {
+    "512": 24750
+   },
+   "new": {
+    "512": 31901
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-redmi-note-15",
+   "brand": "Xiaomi",
+   "series": "Redmi Note",
+   "name": "Redmi Note 15",
+   "prices": {
+    "256": 15750
+   },
+   "new": {
+    "256": 19487
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-redmi-note-15-pro",
+   "brand": "Xiaomi",
+   "series": "Redmi Note",
+   "name": "Redmi Note 15 Pro",
+   "prices": {
+    "256": 18750,
+    "512": 21250
+   },
+   "new": {
+    "256": 23040,
+    "512": 25899
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-redmi-note-15-pro-plus",
+   "brand": "Xiaomi",
+   "series": "Redmi Note",
+   "name": "Redmi Note 15 Pro+",
+   "prices": {
+    "256": 23500
+   },
+   "new": {
+    "256": 28730
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-redmi-note-17",
+   "brand": "Xiaomi",
+   "series": "Redmi Note",
+   "name": "Redmi Note 17",
+   "prices": {
+    "128": 14500,
+    "256": 15250
+   },
+   "new": {
+    "128": 20679,
+    "256": 18486
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-redmi-note-17-pro",
+   "brand": "Xiaomi",
+   "series": "Redmi Note",
+   "name": "Redmi Note 17 Pro",
+   "prices": {
+    "256": 23500
+   },
+   "new": {
+    "256": 28795
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-redmi-note-17-pro-max",
+   "brand": "Xiaomi",
+   "series": "Redmi Note",
+   "name": "Redmi Note 17 Pro Max",
+   "prices": {
+    "256": 31000
+   },
+   "new": {
+    "256": 37750
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-redmi-12",
+   "brand": "Xiaomi",
+   "series": "Redmi",
+   "name": "Redmi 12",
+   "prices": {
+    "128": 9000
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-redmi-13",
+   "brand": "Xiaomi",
+   "series": "Redmi",
+   "name": "Redmi 13",
+   "prices": {
+    "256": 10500
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-redmi-13c",
+   "brand": "Xiaomi",
+   "series": "Redmi",
+   "name": "Redmi 13C",
+   "prices": {
+    "256": 10250
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-redmi-14c",
+   "brand": "Xiaomi",
+   "series": "Redmi",
+   "name": "Redmi 14C",
+   "prices": {
+    "256": 11250
+   },
+   "new": {
+    "256": 14399
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-redmi-15",
+   "brand": "Xiaomi",
+   "series": "Redmi",
+   "name": "Redmi 15",
+   "prices": {
+    "256": 12750
+   },
+   "new": {
+    "256": 15609
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-redmi-15c",
+   "brand": "Xiaomi",
+   "series": "Redmi",
+   "name": "Redmi 15C",
+   "prices": {
+    "128": 11500,
+    "256": 13250
+   },
+   "new": {
+    "128": 14195,
+    "256": 16146
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-redmi-17",
+   "brand": "Xiaomi",
+   "series": "Redmi",
+   "name": "Redmi 17",
+   "prices": {
+    "256": 12750
+   },
+   "new": {
+    "256": 15679
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-redmi-a7-pro",
+   "brand": "Xiaomi",
+   "series": "Redmi",
+   "name": "Redmi A7 Pro",
+   "prices": {
+    "128": 8750
+   },
+   "new": {
+    "128": 10531
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-xiaomi-mi-note-10-lite",
+   "brand": "Xiaomi",
+   "series": "Xiaomi",
+   "name": "Xiaomi Mi Note 10 Lite",
+   "prices": {
+    "128": 9750
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-xiaomi-12t",
+   "brand": "Xiaomi",
+   "series": "Xiaomi",
+   "name": "Xiaomi 12T",
+   "prices": {
+    "256": 19250
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-xiaomi-13t-pro",
+   "brand": "Xiaomi",
+   "series": "Xiaomi",
+   "name": "Xiaomi 13T Pro",
+   "prices": {
+    "512": 30500
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-xiaomi-14t",
+   "brand": "Xiaomi",
+   "series": "Xiaomi",
+   "name": "Xiaomi 14T",
+   "prices": {
+    "512": 33000
+   },
+   "new": {
+    "512": 40150
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-xiaomi-14t-pro",
+   "brand": "Xiaomi",
+   "series": "Xiaomi",
+   "name": "Xiaomi 14T Pro",
+   "prices": {
+    "512": 35750
+   },
+   "new": {
+    "512": 46079
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-xiaomi-15t-pro",
+   "brand": "Xiaomi",
+   "series": "Xiaomi",
+   "name": "Xiaomi 15T Pro",
+   "prices": {
+    "256": 43000,
+    "512": 43500
+   },
+   "new": {
+    "256": 55241,
+    "512": 55620
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-xiaomi-17t",
+   "brand": "Xiaomi",
+   "series": "Xiaomi",
+   "name": "Xiaomi 17T",
+   "prices": {
+    "256": 35750,
+    "512": 38500
+   },
+   "new": {
+    "256": 43591,
+    "512": 46999
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-xiaomi-17t-pro",
+   "brand": "Xiaomi",
+   "series": "Xiaomi",
+   "name": "Xiaomi 17T Pro",
+   "prices": {
+    "256": 48500,
+    "512": 57750,
+    "1024": 63500
+   },
+   "new": {
+    "256": 59237,
+    "512": 70379,
+    "1024": 77423
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-xiaomi-17",
+   "brand": "Xiaomi",
+   "series": "Xiaomi",
+   "name": "Xiaomi 17",
+   "prices": {
+    "512": 66000
+   },
+   "new": {
+    "512": 80639
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-xiaomi-17-ultra",
+   "brand": "Xiaomi",
+   "series": "Xiaomi",
+   "name": "Xiaomi 17 Ultra",
+   "prices": {
+    "512": 73250,
+    "1024": 95250
+   },
+   "new": {
+    "512": 89252,
+    "1024": 116159
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "xiaomi-poco-x8",
+   "brand": "Xiaomi",
+   "series": "Poco",
+   "name": "Poco X8",
+   "prices": {
+    "256": 22000
+   },
+   "new": {
+    "256": 26837
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "tecno-tecno-spark-20-pro-plus",
+   "brand": "Tecno",
+   "series": "Spark",
+   "name": "Tecno Spark 20 Pro+",
+   "prices": {
+    "256": 12250
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "tecno-tecno-spark-30",
+   "brand": "Tecno",
+   "series": "Spark",
+   "name": "Tecno Spark 30",
+   "prices": {
+    "128": 11500
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "tecno-tecno-spark-40",
+   "brand": "Tecno",
+   "series": "Spark",
+   "name": "Tecno Spark 40",
+   "prices": {
+    "256": 10750
+   },
+   "new": {
+    "256": 14406
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "tecno-tecno-spark-50",
+   "brand": "Tecno",
+   "series": "Spark",
+   "name": "Tecno Spark 50",
+   "prices": {
+    "128": 9750
+   },
+   "new": {
+    "128": 12830
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "tecno-tecno-spark-50-5g",
+   "brand": "Tecno",
+   "series": "Spark",
+   "name": "Tecno Spark 50 5G",
+   "prices": {
+    "256": 11250
+   },
+   "new": {
+    "256": 14889
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "tecno-tecno-spark-slim",
+   "brand": "Tecno",
+   "series": "Spark",
+   "name": "Tecno Spark Slim",
+   "prices": {
+    "256": 11250
+   },
+   "new": {
+    "256": 14957
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "tecno-tecno-camon-30",
+   "brand": "Tecno",
+   "series": "Camon",
+   "name": "Tecno Camon 30",
+   "prices": {
+    "256": 14000
+   },
+   "new": {
+    "256": 18817
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "tecno-tecno-camon-40-pro-5g",
+   "brand": "Tecno",
+   "series": "Camon",
+   "name": "Tecno Camon 40 Pro 5G",
+   "prices": {
+    "256": 17750
+   },
+   "new": {
+    "256": 23806
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "tecno-tecno-camon-50",
+   "brand": "Tecno",
+   "series": "Camon",
+   "name": "Tecno Camon 50",
+   "prices": {
+    "256": 18250
+   },
+   "new": {
+    "256": 24221
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "tecno-tecno-camon-50-ultra",
+   "brand": "Tecno",
+   "series": "Camon",
+   "name": "Tecno Camon 50 Ultra",
+   "prices": {
+    "256": 24000
+   },
+   "new": {
+    "256": 31964
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "tecno-tecno-pova-8",
+   "brand": "Tecno",
+   "series": "Pova",
+   "name": "Tecno Pova 8",
+   "prices": {
+    "256": 21000
+   },
+   "new": {
+    "256": 27839
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "tecno-tecno-pova-curve-2",
+   "brand": "Tecno",
+   "series": "Pova",
+   "name": "Tecno Pova Curve 2",
+   "prices": {
+    "128": 14750
+   },
+   "new": {
+    "128": 19638
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "realme-realme-c55",
+   "brand": "Realme",
+   "series": "C",
+   "name": "Realme C55",
+   "prices": {
+    "128": 10000
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "realme-realme-c61",
+   "brand": "Realme",
+   "series": "C",
+   "name": "Realme C61",
+   "prices": {
+    "128": 9750,
+    "256": 11000
+   },
+   "new": {
+    "128": 12892,
+    "256": 14620
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "realme-realme-c63",
+   "brand": "Realme",
+   "series": "C",
+   "name": "Realme C63",
+   "prices": {
+    "256": 12250
+   },
+   "new": {
+    "256": 16338
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "realme-realme-c65",
+   "brand": "Realme",
+   "series": "C",
+   "name": "Realme C65",
+   "prices": {
+    "128": 11500
+   },
+   "new": {
+    "128": 15464
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "realme-realme-c75",
+   "brand": "Realme",
+   "series": "C",
+   "name": "Realme C75",
+   "prices": {
+    "128": 13250,
+    "256": 13750
+   },
+   "new": {
+    "128": 18335,
+    "256": 18369
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "realme-realme-note-60",
+   "brand": "Realme",
+   "series": "Note",
+   "name": "Realme Note 60",
+   "prices": {
+    "128": 9250
+   },
+   "new": {
+    "128": 12351
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "realme-realme-12",
+   "brand": "Realme",
+   "series": "Numara",
+   "name": "Realme 12",
+   "prices": {
+    "256": 13750
+   },
+   "new": {
+    "256": 18408
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "realme-realme-12-pro",
+   "brand": "Realme",
+   "series": "Numara",
+   "name": "Realme 12 Pro",
+   "prices": {
+    "256": 18750
+   },
+   "new": {
+    "256": 24917
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "realme-realme-12-pro-plus",
+   "brand": "Realme",
+   "series": "Numara",
+   "name": "Realme 12 Pro+",
+   "prices": {
+    "512": 28500
+   },
+   "new": {
+    "512": 38085
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "realme-realme-gt-6",
+   "brand": "Realme",
+   "series": "GT",
+   "name": "Realme GT 6",
+   "prices": {
+    "512": 35250
+   },
+   "new": {
+    "512": 46888
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "honor-honor-90",
+   "brand": "Honor",
+   "series": "Numara",
+   "name": "Honor 90",
+   "prices": {
+    "512": 21500
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "honor-honor-600-lite",
+   "brand": "Honor",
+   "series": "Numara",
+   "name": "Honor 600 Lite",
+   "prices": {
+    "256": 22000
+   },
+   "new": {
+    "256": 29399
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "honor-honor-600",
+   "brand": "Honor",
+   "series": "Numara",
+   "name": "Honor 600",
+   "prices": {
+    "256": 23000
+   },
+   "new": {
+    "256": 30719
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "honor-honor-600-pro",
+   "brand": "Honor",
+   "series": "Numara",
+   "name": "Honor 600 Pro",
+   "prices": {
+    "512": 43500
+   },
+   "new": {
+    "512": 57899
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "honor-honor-magic-8-lite",
+   "brand": "Honor",
+   "series": "Magic",
+   "name": "Honor Magic 8 Lite",
+   "prices": {
+    "512": 29000
+   },
+   "new": {
+    "512": 38599
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "honor-honor-magic6-pro",
+   "brand": "Honor",
+   "series": "Magic",
+   "name": "Honor Magic6 Pro",
+   "prices": {
+    "512": 50750
+   },
+   "new": {
+    "512": 72374
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "honor-honor-magic-7-pro",
+   "brand": "Honor",
+   "series": "Magic",
+   "name": "Honor Magic 7 Pro",
+   "prices": {
+    "512": 64500
+   },
+   "new": {
+    "512": 85863
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "oppo-oppo-a5",
+   "brand": "Oppo",
+   "series": "A",
+   "name": "Oppo A5",
+   "prices": {
+    "128": 9250,
+    "256": 11500
+   },
+   "new": {
+    "128": 12432,
+    "256": 15383
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "oppo-oppo-a5-5g",
+   "brand": "Oppo",
+   "series": "A",
+   "name": "Oppo A5 5G",
+   "prices": {
+    "256": 13500
+   },
+   "new": {
+    "256": 17934
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "oppo-oppo-a5-pro",
+   "brand": "Oppo",
+   "series": "A",
+   "name": "Oppo A5 Pro",
+   "prices": {
+    "256": 12250
+   },
+   "new": {
+    "256": 16394
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "oppo-oppo-a6-pro",
+   "brand": "Oppo",
+   "series": "A",
+   "name": "Oppo A6 Pro",
+   "prices": {
+    "256": 16750
+   },
+   "new": {
+    "256": 22464
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "oppo-oppo-a6t-5g",
+   "brand": "Oppo",
+   "series": "A",
+   "name": "Oppo A6T 5G",
+   "prices": {
+    "128": 11250,
+    "256": 13000
+   },
+   "new": {
+    "128": 15031,
+    "256": 17433
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "oppo-oppo-a6x",
+   "brand": "Oppo",
+   "series": "A",
+   "name": "Oppo A6X",
+   "prices": {
+    "128": 9250
+   },
+   "new": {
+    "128": 12349
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "oppo-oppo-a60",
+   "brand": "Oppo",
+   "series": "A",
+   "name": "Oppo A60",
+   "prices": {
+    "256": 13250
+   },
+   "new": {
+    "256": 17819
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "oppo-oppo-reno11-f",
+   "brand": "Oppo",
+   "series": "Reno",
+   "name": "Oppo Reno11 F",
+   "prices": {
+    "256": 17500
+   },
+   "new": {
+    "256": 25080
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "oppo-oppo-reno-13f",
+   "brand": "Oppo",
+   "series": "Reno",
+   "name": "Oppo Reno 13F",
+   "prices": {
+    "256": 15500
+   },
+   "new": {
+    "256": 20709
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "oppo-oppo-reno-14f",
+   "brand": "Oppo",
+   "series": "Reno",
+   "name": "Oppo Reno 14F",
+   "prices": {
+    "256": 22500
+   },
+   "new": {
+    "256": 29866
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "oppo-oppo-reno-15f-5g",
+   "brand": "Oppo",
+   "series": "Reno",
+   "name": "Oppo Reno 15F 5G",
+   "prices": {
+    "256": 25000
+   },
+   "new": {
+    "256": 33489
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "oppo-oppo-reno-15-5g",
+   "brand": "Oppo",
+   "series": "Reno",
+   "name": "Oppo Reno 15 5G",
+   "prices": {
+    "256": 36250
+   },
+   "new": {
+    "256": 48215
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "oppo-oppo-reno-15-pro-5g",
+   "brand": "Oppo",
+   "series": "Reno",
+   "name": "Oppo Reno 15 Pro 5G",
+   "prices": {
+    "512": 40500
+   },
+   "new": {
+    "512": 53899
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "oppo-oppo-reno-16f",
+   "brand": "Oppo",
+   "series": "Reno",
+   "name": "Oppo Reno 16F",
+   "prices": {
+    "128": 28000,
+    "256": 34500
+   },
+   "new": {
+    "128": 37239,
+    "256": 45961
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "vivo-vivo-y04",
+   "brand": "Vivo",
+   "series": "Y",
+   "name": "Vivo Y04",
+   "prices": {
+    "128": 9500,
+    "256": 10250
+   },
+   "new": {
+    "128": 12609,
+    "256": 13727
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "vivo-vivo-y05",
+   "brand": "Vivo",
+   "series": "Y",
+   "name": "Vivo Y05",
+   "prices": {
+    "128": 10250
+   },
+   "new": {
+    "128": 13579
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "vivo-vivo-y11d",
+   "brand": "Vivo",
+   "series": "Y",
+   "name": "Vivo Y11d",
+   "prices": {
+    "256": 10750
+   },
+   "new": {
+    "256": 14364
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "vivo-vivo-y19s",
+   "brand": "Vivo",
+   "series": "Y",
+   "name": "Vivo Y19s",
+   "prices": {
+    "256": 15000
+   },
+   "new": {
+    "256": 20093
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "vivo-vivo-y21s",
+   "brand": "Vivo",
+   "series": "Y",
+   "name": "Vivo Y21s",
+   "prices": {
+    "128": 8000
+   },
+   "new": null,
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "vivo-vivo-y29s",
+   "brand": "Vivo",
+   "series": "Y",
+   "name": "Vivo Y29s",
+   "prices": {
+    "256": 11500
+   },
+   "new": {
+    "256": 15465
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "vivo-vivo-y31-5g",
+   "brand": "Vivo",
+   "series": "Y",
+   "name": "Vivo Y31 5G",
+   "prices": {
+    "256": 14250
+   },
+   "new": {
+    "256": 18962
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "vivo-vivo-v30",
+   "brand": "Vivo",
+   "series": "V",
+   "name": "Vivo V30",
+   "prices": {
+    "256": 18500
+   },
+   "new": {
+    "256": 26440
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "vivo-vivo-v30-lite",
+   "brand": "Vivo",
+   "series": "V",
+   "name": "Vivo V30 Lite",
+   "prices": {
+    "256": 11500
+   },
+   "new": {
+    "256": 16315
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "vivo-vivo-v40",
+   "brand": "Vivo",
+   "series": "V",
+   "name": "Vivo V40",
+   "prices": {
+    "256": 20250
+   },
+   "new": {
+    "256": 28913
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "vivo-vivo-v50-lite",
+   "brand": "Vivo",
+   "series": "V",
+   "name": "Vivo V50 Lite",
+   "prices": {
+    "256": 13000
+   },
+   "new": {
+    "256": 17395
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "vivo-vivo-v60-lite",
+   "brand": "Vivo",
+   "series": "V",
+   "name": "Vivo V60 Lite",
+   "prices": {
+    "256": 14000
+   },
+   "new": {
+    "256": 18815
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "vivo-vivo-v70-fe",
+   "brand": "Vivo",
+   "series": "V",
+   "name": "Vivo V70 FE",
+   "prices": {
+    "256": 23000
+   },
+   "new": {
+    "256": 30719
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "vivo-vivo-v70",
+   "brand": "Vivo",
+   "series": "V",
+   "name": "Vivo V70",
+   "prices": {
+    "256": 36000
+   },
+   "new": {
+    "256": 47999
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "vivo-vivo-x200-fe",
+   "brand": "Vivo",
+   "series": "X",
+   "name": "Vivo X200 FE",
+   "prices": {
+    "256": 34500
+   },
+   "new": {
+    "256": 46079
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "vivo-vivo-x300-pro",
+   "brand": "Vivo",
+   "series": "X",
+   "name": "Vivo X300 Pro",
+   "prices": {
+    "512": 60500
+   },
+   "new": {
+    "512": 80749
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "infinix-infinix-smart-9",
+   "brand": "Infinix",
+   "series": "Smart",
+   "name": "Infinix Smart 9",
+   "prices": {
+    "64": 7250
+   },
+   "new": {
+    "64": 9598
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "infinix-infinix-smart-10",
+   "brand": "Infinix",
+   "series": "Smart",
+   "name": "Infinix Smart 10",
+   "prices": {
+    "128": 7500
+   },
+   "new": {
+    "128": 9932
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "infinix-infinix-hot-60i",
+   "brand": "Infinix",
+   "series": "Hot",
+   "name": "Infinix Hot 60i",
+   "prices": {
+    "128": 10750,
+    "256": 12250
+   },
+   "new": {
+    "128": 14399,
+    "256": 16248
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "huawei-huawei-nova-11",
+   "brand": "Huawei",
+   "series": "Nova",
+   "name": "Huawei Nova 11",
+   "prices": {
+    "256": 20000
+   },
+   "new": {
+    "256": 27929
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "huawei-huawei-nova-14-pro",
+   "brand": "Huawei",
+   "series": "Nova",
+   "name": "Huawei Nova 14 Pro",
+   "prices": {
+    "512": 22750
+   },
+   "new": {
+    "512": 30399
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "huawei-huawei-pura-70-pro",
+   "brand": "Huawei",
+   "series": "Pura",
+   "name": "Huawei Pura 70 Pro",
+   "prices": {
+    "512": 33000
+   },
+   "new": {
+    "512": 45837
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "huawei-huawei-pura-80-pro",
+   "brand": "Huawei",
+   "series": "Pura",
+   "name": "Huawei Pura 80 Pro",
+   "prices": {
+    "512": 41500
+   },
+   "new": {
+    "512": 55275
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "huawei-huawei-pura-80-ultra",
+   "brand": "Huawei",
+   "series": "Pura",
+   "name": "Huawei Pura 80 Ultra",
+   "prices": {
+    "512": 62500
+   },
+   "new": {
+    "512": 83478
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "huawei-huawei-pura-90s-pro",
+   "brand": "Huawei",
+   "series": "Pura",
+   "name": "Huawei Pura 90s Pro",
+   "prices": {
+    "256": 44750,
+    "512": 61500
+   },
+   "new": {
+    "256": 59650,
+    "512": 82024
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "huawei-huawei-pura-90s-pro-max",
+   "brand": "Huawei",
+   "series": "Pura",
+   "name": "Huawei Pura 90s Pro Max",
+   "prices": {
+    "512": 70750
+   },
+   "new": {
+    "512": 94290
+   },
+   "newKind": "market",
+   "colors": []
+  },
+  {
+   "id": "huawei-huawei-mate-x7",
+   "brand": "Huawei",
+   "series": "Mate",
+   "name": "Huawei Mate X7",
+   "prices": {
+    "512": 90250
+   },
+   "new": {
+    "512": 120319
+   },
+   "newKind": "market",
+   "colors": []
+  }
+ ]
+}
