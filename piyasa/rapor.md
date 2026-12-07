@@ -1,12 +1,14 @@
-# Piyasa fiyat raporu — 2026-11-30
+# Piyasa fiyat raporu — 2026-12-07
 
-Dolar kuru: 50.79 ₺ · Akakçe'den 800 ürün okundu, listedeki 151 model/hafıza eşleşti.
+Dolar kuru: 50.99 ₺ · Akakçe'den 800 ürün okundu, listedeki 145 model/hafıza eşleşti.
 
-- Piyasa değişimiyle güncellenen fiyat: **65**
-- Sadece kur farkıyla güncellenen: 156
-- %15 sınırına takılan: 1
+- Piyasa değişimiyle güncellenen fiyat: **121**
+- Sadece kur farkıyla güncellenen: 160
+- %15 sınırına takılan: 3
 
 ## Sınırlanan değişiklikler
 
-- Redmi Note 14 Pro 512 GB: piyasa %+18, uygulanan %+15
+- iPhone 13 128 GB: piyasa %+16, uygulanan %+15
+- Galaxy S23 Ultra 256 GB: piyasa %+34, uygulanan %+15
+- Xiaomi 15T Pro 512 GB: piyasa %+24, uygulanan %+15
 
